@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 4 Token dApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Week 4 Token dApp</h1>
+        <button id="connectWallet">Connect Wallet</button>
+        <p id="userAddress">Not connected</p>
+        <p>Balance: <span id="balance">0</span> W4T</p>
+        <hr>
+        <h2>Transfer Tokens</h2>
+        <input type="text" id="recipient" placeholder="Recipient address">
+        <input type="number" id="amount" placeholder="Amount">
+        <button id="transferBtn">Transfer</button>
+        <p id="status"></p>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>

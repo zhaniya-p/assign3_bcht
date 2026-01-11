@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SimpleStorage Frontend</title>
+</head>
+<body>
+  <h1>SimpleStorage Frontend</h1>
+
+  <button id="connectButton">Connect MetaMask</button>
+  <p>Account: <span id="account">Not connected</span></p>
+
+  <button id="readButton">Read Contract Value</button>
+  <p>Contract Value: <span id="value">-</span></p>
+
+  <!-- подключаем script.js -->
+<script type="module">
+  import { ethers } from "https://cdn.jsdelivr.net/npm/ethers@6.9.0/dist/ethers.min.js";
+  window.ethers = ethers;
+</script>
+<script type="module" src="script.js"></script>
+</body>
+</html>

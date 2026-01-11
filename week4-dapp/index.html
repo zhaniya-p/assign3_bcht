@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyToken dApp</title>
+  <!-- Load ethers.js first -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.9.2/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <h1>MyToken dApp (Sepolia)</h1>
+
+  <button id="connectBtn">Connect Wallet</button>
+  <p>Your address: <span id="userAddress">Not connected</span></p>
+  <p>Your balance: <span id="balance">0</span> MTK</p>
+
+  <h2>Transfer Tokens</h2>
+  <input type="text" id="recipient" placeholder="Recipient address" size="42">
+  <input type="number" id="amount" placeholder="Amount">
+  <button id="transferBtn">Transfer</button>
+
+  <p id="status"></p>
+
+  <!-- Load your script AFTER ethers.js -->
+  <script src="app.js"></script>
+</body>
+</html>
